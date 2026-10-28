@@ -2,7 +2,10 @@ import { Directive, ElementRef, Input, OnInit} from "@angular/core";
 import { LOCALE_ID, Inject } from "@angular/core";
 import { EllipsisPipe } from "../pipe/ellipsis.pipe";
 
-@Directive({ selector: "[internationalization]" })
+@Directive({
+    selector: "[internationalization]",
+    standalone: false
+})
 export class InternationalizationDirective implements OnInit{
 
     private _data: any[] = [];

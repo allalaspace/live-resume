@@ -1,7 +1,8 @@
 import { Pipe } from "@angular/core";
 
 @Pipe({
-  name: "ellipsis"
+    name: "ellipsis",
+    standalone: false
 })
 export class EllipsisPipe {
   transform(val: string, args: number = 60) {

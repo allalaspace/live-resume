@@ -1,10 +1,12 @@
-import { Component, OnInit, HostListener } from "@angular/core";
+import { Component, OnInit, HostListener, ChangeDetectionStrategy } from "@angular/core";
 import { debounce } from "../core/utils";
 
 @Component({
-  selector: "app-resume",
-  templateUrl: "./resume.component.html",
-  styleUrls: ["./resume.component.css", "./resume.component.responsivity.css"]
+    selector: "app-resume",
+    templateUrl: "./resume.component.html",
+    styleUrls: ["./resume.component.css", "./resume.component.responsivity.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class ResumeComponent implements OnInit {
 

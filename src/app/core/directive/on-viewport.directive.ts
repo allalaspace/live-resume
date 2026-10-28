@@ -6,7 +6,8 @@ import {
 } from "@angular/core";
 
 @Directive({
-  selector: "[in-viewport]"
+    selector: "[in-viewport]",
+    standalone: false
 })
 
 export class InViewportDirective implements OnInit, OnChanges {

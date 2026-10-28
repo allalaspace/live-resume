@@ -1,4 +1,4 @@
-import { Component, ElementRef, HostListener, Inject, OnDestroy, OnInit, ViewChild } from "@angular/core";
+import { Component, ElementRef, HostListener, Inject, OnDestroy, OnInit, ViewChild, ChangeDetectionStrategy } from "@angular/core";
 import { NavigationEnd, Router } from "@angular/router";
 import { LOCALE_ID } from "@angular/core";
 import { Subscription } from "rxjs";
@@ -8,9 +8,11 @@ import { AssistantService, AssistantSource, ChatTurn } from "./assistant.service
 type ErrorCode = "rate_limit" | "unconfigured" | "upstream" | "invalid" | null;
 
 @Component({
-  selector: "app-assistant",
-  templateUrl: "./assistant.component.html",
-  styleUrls: ["./assistant.component.scss"]
+    selector: "app-assistant",
+    templateUrl: "./assistant.component.html",
+    styleUrls: ["./assistant.component.scss"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class AssistantComponent implements OnInit, OnDestroy {
   open = false;

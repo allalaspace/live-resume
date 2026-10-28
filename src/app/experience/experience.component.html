@@ -1,51 +1,67 @@
 <section id="experience" class="landscape" [style.backgroundImage]="'url('+backgroundUrl+')'">
-    <div class="overlay">
-        <div class="container">
-            <div class="top-container">
-                <div class="title">
-                    <h1 i18n="nav@@experiences">Experiences</h1>
-                </div>
-            </div>
-
-            <div class="middle-container">
-                <ol class="timeline">
-                    <li *ngFor="let exp of experiencesOrdered" class="card">
-                        <div class="header-block">
-                            <div class="logo-block" *ngIf="exp.logo">
-                                <a *ngIf="exp.website; else plainLogo" href="{{ exp.website }}" target="_blank" rel="noopener noreferrer"><img src="{{ exp.logo }}" alt="{{ exp.companyName }}"></a>
-                                <ng-template #plainLogo>
-                                    <img src="{{ exp.logo }}" alt="{{ exp.companyName }}">
-                                </ng-template>
-                            </div>
-                            <div class="info-block">
-                                <div class="company-name">
-                                    <a *ngIf="exp.website; else plainName" href="{{ exp.website }}" target="_blank" rel="noopener noreferrer">{{ exp.companyName }}</a>
-                                    <ng-template #plainName><span>{{ exp.companyName }}</span></ng-template>
-                                </div>
-                                <div class="role" internationalization [data]="exp.internationalizations" property='role'>Loading...</div>
-                                <div class="period">
-                                    <span>{{ exp.startAt | safariDateFormatter | localizedDate:'MMM yyyy' }}</span>
-                                    <span class="devider">-</span>
-                                    <span>{{ (exp.endAt | safariDateFormatter | localizedDate:'MMM yyyy') }}</span>
-                                </div>
-                                <div class="location">
-                                    <span class="city" internationalization [data]="exp.internationalizations" property='city'>Loading...</span>
-                                    <span class="devider" *ngIf="hasCityAndCountry(exp)">,&nbsp;</span>
-                                    <span class="country" internationalization [data]="exp.internationalizations" property='country'></span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="description" [class.clamped]="!isExpanded(exp.id)" internationalization [data]="exp.internationalizations" property='description'>Loading...</div>
-                        <div class="technologies">
-                            <span class="hashtag" *ngFor="let technology of exp.technologies">{{ technology }}</span>
-                        </div>
-                        <button type="button" class="toggle" (click)="toggle(exp.id)" [attr.aria-expanded]="isExpanded(exp.id)">
-                            <span *ngIf="!isExpanded(exp.id)" i18n="posts@@readMore">Read more</span>
-                            <span *ngIf="isExpanded(exp.id)" i18n="experience@@showLess">Show less</span>
-                        </button>
-                    </li>
-                </ol>
-            </div>
+  <div class="overlay">
+    <div class="container">
+      <div class="top-container">
+        <div class="title">
+          <h1 i18n="nav@@experiences">Experiences</h1>
         </div>
+      </div>
+
+      <div class="middle-container">
+        <ol class="timeline">
+          @for (exp of experiencesOrdered; track exp) {
+            <li class="card">
+              <div class="header-block">
+                @if (exp.logo) {
+                  <div class="logo-block">
+                    @if (exp.website) {
+                      <a href="{{ exp.website }}" target="_blank" rel="noopener noreferrer"><img src="{{ exp.logo }}" alt="{{ exp.companyName }}"></a>
+                    } @else {
+                      <img src="{{ exp.logo }}" alt="{{ exp.companyName }}">
+                    }
+                  </div>
+                }
+                <div class="info-block">
+                  <div class="company-name">
+                    @if (exp.website) {
+                      <a href="{{ exp.website }}" target="_blank" rel="noopener noreferrer">{{ exp.companyName }}</a>
+                    } @else {
+                      <span>{{ exp.companyName }}</span>
+                    }
+                  </div>
+                  <div class="role" internationalization [data]="exp.internationalizations" property='role'>Loading...</div>
+                  <div class="period">
+                    <span>{{ exp.startAt | safariDateFormatter | localizedDate:'MMM yyyy' }}</span>
+                    <span class="devider">-</span>
+                    <span>{{ (exp.endAt | safariDateFormatter | localizedDate:'MMM yyyy') }}</span>
+                  </div>
+                  <div class="location">
+                    <span class="city" internationalization [data]="exp.internationalizations" property='city'>Loading...</span>
+                    @if (hasCityAndCountry(exp)) {
+                      <span class="devider">,&nbsp;</span>
+                    }
+                    <span class="country" internationalization [data]="exp.internationalizations" property='country'></span>
+                  </div>
+                </div>
+              </div>
+              <div class="description" [class.clamped]="!isExpanded(exp.id)" internationalization [data]="exp.internationalizations" property='description'>Loading...</div>
+              <div class="technologies">
+                @for (technology of exp.technologies; track technology) {
+                  <span class="hashtag">{{ technology }}</span>
+                }
+              </div>
+              <button type="button" class="toggle" (click)="toggle(exp.id)" [attr.aria-expanded]="isExpanded(exp.id)">
+                @if (!isExpanded(exp.id)) {
+                  <span i18n="posts@@readMore">Read more</span>
+                }
+                @if (isExpanded(exp.id)) {
+                  <span i18n="experience@@showLess">Show less</span>
+                }
+              </button>
+            </li>
+          }
+        </ol>
+      </div>
     </div>
+  </div>
 </section>

@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy } from "@angular/core";
+import { Component, OnInit, OnDestroy, ChangeDetectionStrategy } from "@angular/core";
 import { DataService } from "../core/data.service";
 import { IAbout } from "./about-interfaces";
 import { IExperience } from "../experience/experience-interfaces";
@@ -8,9 +8,11 @@ import { fab } from "@fortawesome/free-brands-svg-icons";
 import { Subscription } from "rxjs";
 
 @Component({
-  selector: "app-about",
-  templateUrl: "./about.component.html",
-  styleUrls: ["./about.component.scss", "./about.component.responsivity.scss"]
+    selector: "app-about",
+    templateUrl: "./about.component.html",
+    styleUrls: ["./about.component.scss", "./about.component.responsivity.scss"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class AboutComponent implements OnInit, OnDestroy {
 
