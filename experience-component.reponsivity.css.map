@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/experience/experience-component.reponsivity.scss"],
+  "sourcesContent": ["@media screen and (max-width: 1024px) {\n    .top-container .title h1 {\n        font-size: 38px;\n    }\n\n    .company-name {\n        font-size: 26px;\n    }\n\n    .landscape {\n        background-attachment: scroll;\n    }\n}\n\n@media screen and (max-width: 720px) {\n    .overlay {\n        padding-top: 6em;\n        padding-bottom: 2em;\n    }\n\n    .top-container .title h1 {\n        text-align: center;\n        font-size: 32px;\n    }\n\n    .card {\n        padding: 1.25rem 1rem 1rem;\n    }\n\n    .header-block {\n        flex-direction: column;\n        align-items: flex-start;\n    }\n\n    .company-name {\n        font-size: 24px;\n    }\n\n    .description {\n        font-size: 15px;\n    }\n}\n\n@media screen and (max-width: 420px) {\n    .top-container .title h1 {\n        font-size: 28px;\n    }\n\n    .header-block .logo-block img {\n        height: 48px;\n    }\n}\n"],
+  "mappings": ";AAAA,OAAA,YAAA,WAAA;AACI,GAAA,cAAA,CAAA,MAAA;AACI,eAAA;;AAGJ,GAAA;AACI,eAAA;;AAGJ,GAAA;AACI,2BAAA;;;AAIR,OAAA,YAAA,WAAA;AACI,GAAA;AACI,iBAAA;AACA,oBAAA;;AAGJ,GAnBA,cAmBA,CAnBA,MAmBA;AACI,gBAAA;AACA,eAAA;;AAGJ,GAAA;AACI,aAAA,QAAA,KAAA;;AAGJ,GAAA;AACI,oBAAA;AACA,iBAAA;;AAGJ,GA7BA;AA8BI,eAAA;;AAGJ,GAAA;AACI,eAAA;;;AAIR,OAAA,YAAA,WAAA;AACI,GA3CA,cA2CA,CA3CA,MA2CA;AACI,eAAA;;AAGJ,GAnBA,aAmBA,CAAA,WAAA;AACI,YAAA;;;",
+  "names": []
+}

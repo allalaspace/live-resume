@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/404/page-not-found.component.responsivity.scss"],
+  "sourcesContent": ["@media screen and (max-width: 990px) {\n\n    .page-not-found-text {\n        font-size: 23em;\n    }\n}\n\n@media screen and (max-width: 790px) {\n\n    .page-not-found-text {\n        font-size: 20em;\n    }\n}\n\n@media screen and (max-width: 690px) {\n\n    .page-not-found-text {\n        font-size: 18em;\n    }\n}\n\n@media screen and (max-width: 600px) {\n\n    .page-not-found-text {\n        font-size: 14em;\n    }\n}\n\n@media screen and (max-width: 500px) {\n\n    .page-not-found-text {\n        font-size: 10em;\n    }\n}"],
+  "mappings": ";AAAA,OAAA,YAAA,WAAA;AAEI,GAAA;AACI,eAAA;;;AAIR,OAAA,YAAA,WAAA;AAEI,GAPA;AAQI,eAAA;;;AAIR,OAAA,YAAA,WAAA;AAEI,GAdA;AAeI,eAAA;;;AAIR,OAAA,YAAA,WAAA;AAEI,GArBA;AAsBI,eAAA;;;AAIR,OAAA,YAAA,WAAA;AAEI,GA5BA;AA6BI,eAAA;;;",
+  "names": []
+}

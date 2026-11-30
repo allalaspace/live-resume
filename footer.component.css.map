@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/footer/footer.component.css"],
+  "sourcesContent": ["footer {\n    background-color: #3a5f8e;\n    display: flex;\n    flex-wrap: wrap;\n}\n\n.fork-github {\n    text-align: left;\n    font-weight: 500;\n    flex-grow: 1;\n}\n\n.fork-github a {\n    color: #fff;\n    text-decoration: none;\n}\n\n.fork-github span {\n    margin-left: 0.5em;\n}\n\n.fork-github a:hover {\n    text-decoration: underline;\n}\n\n.icon {\n    font-size: 18px;\n    color: #fff;\n}\n\n.copyright {\n    text-align: right;\n    color: #fff;\n    font-weight: 600;\n}\n\np {\n    margin: 0;\n    padding: 1em;\n}"],
+  "mappings": ";AAAA;AACI,oBAAkB;AAClB,WAAS;AACT,aAAW;AACf;AAEA,CAAC;AACG,cAAY;AACZ,eAAa;AACb,aAAW;AACf;AAEA,CANC,YAMY;AACT,SAAO;AACP,mBAAiB;AACrB;AAEA,CAXC,YAWY;AACT,eAAa;AACjB;AAEA,CAfC,YAeY,CAAC;AACV,mBAAiB;AACrB;AAEA,CAAC;AACG,aAAW;AACX,SAAO;AACX;AAEA,CAAC;AACG,cAAY;AACZ,SAAO;AACP,eAAa;AACjB;AAEA;AACI,UAAQ;AACR,WAAS;AACb;",
+  "names": []
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/resume/resume.component.css"],
+  "sourcesContent": ["app-header {\n    display: flex;\n    justify-content: center;\n    position: absolute;\n    z-index: 1001;\n    width: 100%;\n    padding: 1em 0;\n    transition: 0.3s;\n}\n\n.sticky {\n    position: fixed;\n    background-color: #fff;\n    box-shadow: 0 0 9px 0 rgba(112, 112, 112, 0.43);\n}\n\napp-footer {\n    position: relative;\n    top: -3em;\n}"],
+  "mappings": ";AAAA;AACI,WAAS;AACT,mBAAiB;AACjB,YAAU;AACV,WAAS;AACT,SAAO;AACP,WAAS,IAAI;AACb,cAAY;AAChB;AAEA,CAAC;AACG,YAAU;AACV,oBAAkB;AAClB,cAAY,EAAE,EAAE,IAAI,EAAE,KAAK,GAAG,EAAE,GAAG,EAAE,GAAG,EAAE;AAC9C;AAEA;AACI,YAAU;AACV,OAAK;AACT;",
+  "names": []
+}

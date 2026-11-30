@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/posts/posts.component.responsivity.scss"],
+  "sourcesContent": ["@media screen and (max-width: 960px) {\n    .grid {\n        grid-template-columns: repeat(2, minmax(0, 1fr));\n    }\n\n    .container h1 {\n        font-size: 38px;\n    }\n}\n\n@media screen and (max-width: 600px) {\n    .grid {\n        grid-template-columns: 1fr;\n    }\n\n    .container {\n        h1 {\n            font-size: 32px;\n        }\n\n        p.synopsis,\n        p.empty {\n            font-size: 16px;\n        }\n    }\n}\n"],
+  "mappings": ";AAAA,OAAA,YAAA,WAAA;AACI,GAAA;AACI,2BAAA,OAAA,CAAA,EAAA,OAAA,CAAA,EAAA;;AAGJ,GAAA,UAAA;AACI,eAAA;;;AAIR,OAAA,YAAA,WAAA;AACI,GAVA;AAWI,2BAAA;;AAIA,GAXJ,UAWI;AACI,eAAA;;AAGJ,GAfJ,UAeI,CAAA,CAAA;EAAA,CAfJ,UAeI,CAAA,CAAA;AAEI,eAAA;;;",
+  "names": []
+}

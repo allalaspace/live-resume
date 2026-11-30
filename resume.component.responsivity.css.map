@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/resume/resume.component.responsivity.css"],
+  "sourcesContent": ["@media screen and (max-width: 1024px) {\n\n    app-header { padding: 0; }\n\n    .sticky {\n        background-color: transparent;\n        box-shadow: none;\n    }\n}"],
+  "mappings": ";AAAA,OAAO,YAAW,WAAY;AAE1B;AAAa,aAAS;AAAG;AAEzB,GAAC;AACG,sBAAkB;AAClB,gBAAY;AAChB;AACJ;",
+  "names": []
+}

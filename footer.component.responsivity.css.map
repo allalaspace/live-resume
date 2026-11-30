@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/footer/footer.component.responsivity.css"],
+  "sourcesContent": ["@media screen and (max-width: 500px) {\n\n    .copyright {\n        text-align: center;\n    }\n}\n\n@media screen and (max-width: 370px) {\n\n    .fork-github {\n        text-align: center;\n    }\n\n    .copyright {\n        flex-grow: 1;\n    }\n}"],
+  "mappings": ";AAAA,OAAO,YAAW,WAAY;AAE1B,GAAC;AACG,gBAAY;AAChB;AACJ;AAEA,OAAO,YAAW,WAAY;AAE1B,GAAC;AACG,gBAAY;AAChB;AAEA,GAXC;AAYG,eAAW;AACf;AACJ;",
+  "names": []
+}
