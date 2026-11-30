@@ -1,13 +1,15 @@
-import { Component, OnInit, OnDestroy, Input, ViewChild, ElementRef, Renderer2, Inject, LOCALE_ID, AfterViewInit } from "@angular/core";
+import { Component, OnInit, OnDestroy, Input, ViewChild, ElementRef, Renderer2, Inject, LOCALE_ID, AfterViewInit, ChangeDetectionStrategy } from "@angular/core";
 import { faBars, faShareAlt, faCloudDownloadAlt, faDownload, IconDefinition } from "@fortawesome/free-solid-svg-icons";
 import { NgNavigatorShareService } from "ng-navigator-share";
 import { PwaService } from "../services/pwa.service";
 import { Subscription } from "rxjs";
 
 @Component({
-  selector: "app-header",
-  templateUrl: "./header.component.html",
-  styleUrls: ["./header.component.scss", "./header.component.responsivity.scss"]
+    selector: "app-header",
+    templateUrl: "./header.component.html",
+    styleUrls: ["./header.component.scss", "./header.component.responsivity.scss"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 
 export class HeaderComponent implements OnInit, AfterViewInit, OnDestroy {

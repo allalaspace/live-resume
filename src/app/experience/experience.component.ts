@@ -1,12 +1,14 @@
-import { Component, OnInit, Inject, LOCALE_ID } from "@angular/core";
+import { Component, OnInit, Inject, LOCALE_ID, ChangeDetectionStrategy } from "@angular/core";
 import { IExperience } from "./experience-interfaces";
 import { DataService } from "../core/data.service";
 import { SorterService } from "../core/sorter.service";
 
 @Component({
-  selector: "app-experience",
-  templateUrl: "./experience.component.html",
-  styleUrls: ["./experience.component.scss", "experience-component.reponsivity.scss"]
+    selector: "app-experience",
+    templateUrl: "./experience.component.html",
+    styleUrls: ["./experience.component.scss", "experience-component.reponsivity.scss"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class ExperienceComponent implements OnInit {
 

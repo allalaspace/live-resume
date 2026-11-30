@@ -1,11 +1,13 @@
-import { Component, OnInit } from "@angular/core";
+import { Component, OnInit, ChangeDetectionStrategy } from "@angular/core";
 import { DataService } from "../core/data.service";
 import { IPost } from "./posts-interfaces";
 
 @Component({
-  selector: "app-posts",
-  templateUrl: "./posts.component.html",
-  styleUrls: ["./posts.component.scss", "./posts.component.responsivity.scss"]
+    selector: "app-posts",
+    templateUrl: "./posts.component.html",
+    styleUrls: ["./posts.component.scss", "./posts.component.responsivity.scss"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class PostsComponent implements OnInit {
 

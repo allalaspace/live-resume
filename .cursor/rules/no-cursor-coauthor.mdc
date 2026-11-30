@@ -1,0 +1,14 @@
+---
+description: Ne jamais ajouter le trailer Co-authored-by de Cursor
+alwaysApply: true
+---
+
+# Commits
+
+N'ajoute jamais ce trailer dans un message de commit, une pull request, ou un message de merge :
+
+```
+Co-authored-by: Cursor <cursoragent@cursor.com>
+```
+
+Le commit ne porte que l'auteur humain. Si ce trailer est déjà présent sur un commit de la branche, retire-le avant de pousser.

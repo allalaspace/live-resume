@@ -1,12 +1,14 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { SupabaseService } from '../../services/supabase.service';
 import { faTimes } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
-  selector: 'app-firebase-contact',
-  templateUrl: './firebase-contact.component.html',
-  styleUrls: ['./firebase-contact.component.scss']
+    selector: 'app-firebase-contact',
+    templateUrl: './firebase-contact.component.html',
+    styleUrls: ['./firebase-contact.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class FirebaseContactComponent implements OnInit {
   contactForm: FormGroup;

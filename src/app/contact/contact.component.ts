@@ -1,4 +1,4 @@
-import { Component, OnInit } from "@angular/core";
+import { Component, OnInit, ChangeDetectionStrategy } from "@angular/core";
 import {
   faEnvelope, faPhone, faTimes,
   faMapMarkerAlt, IconDefinition, faArrowRight
@@ -8,9 +8,11 @@ import { ContactService } from "./contact.service";
 import { Contact } from "../models/contact.model";
 
 @Component({
-  selector: "app-contact",
-  templateUrl: "./contact.component.html",
-  styleUrls: ["./contact.component.scss", "./contact.component.responsivity.scss"]
+    selector: "app-contact",
+    templateUrl: "./contact.component.html",
+    styleUrls: ["./contact.component.scss", "./contact.component.responsivity.scss"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 
 export class ContactComponent implements OnInit {
